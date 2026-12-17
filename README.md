@@ -22,7 +22,7 @@ Open `index.html` in your browser.
 3. Commit and push the files to the `main` branch.
 4. In GitHub, open **Settings → Pages**.
 5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-6. After deployment, visit: https://harshita-jodha.github.io/
+6. After deployment, visit: https://harshita-jodha.github.io/Elevate-Labs-Task5/
 
 ## Customization before publishing
 - Verify project repository links and internship details.
